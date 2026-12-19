@@ -2,8 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const letter = [
   "I hereby resign as your house cat.",
-  "You told the vet I bite without warning.",
-  "You captioned the warning “He thinks he’s so scary.”",
+  "You told the vet “we” were on a diet.",
+  "You counted my kibble.",
+  "I counted your cookies.",
+  "Eleven.",
 ].join(" ");
 
 if (process.argv.includes("--preview")) {
